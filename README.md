@@ -1,16 +1,13 @@
-## Hi there 👋
+### hi, madstealthez here 👋
 
-<!--
-**madstealthez/madstealthez** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+DevOps enthusiast automating infrastructure and CI/CD pipelines. Based in Malaysia.
 
-Here are some ideas to get you started:
+- rewrites it once, then leaves it alone
+- happy to pair on open-source stuff
+- keeps notes about developer tooling that will never be published
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=madstealthez&hide_border=true&theme=merko" alt="Commit streak" />
+
+<img width="99%" src="https://github-readme-activity-graph.vercel.app/graph?username=madstealthez&hide_border=true&theme=xcode" alt="Contribution graph" />
+
+<img src="https://img.shields.io/badge/Linux-39d353?style=for-the-badge&logoColor=white" alt="Linux" /> <img src="https://img.shields.io/badge/Kubernetes-39d353?style=for-the-badge&logoColor=white" alt="Kubernetes" /> <img src="https://img.shields.io/badge/Docker-39d353?style=for-the-badge&logoColor=white" alt="Docker" />
